@@ -1,2 +1,3 @@
-# Biometriq-
-BIOMETRIQ — Human Performance System 
+# BIOMETRIQ
+Human Performance System 
+Measure. Train. Recover. Evolve.
